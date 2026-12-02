@@ -42,3 +42,47 @@ We choose a data structure based on the type of data, required operations, memor
 10. What is the difference between Data Structure and Algorithm?
 
 A data structure organizes and stores data, whereas an algorithm defines the steps used to process that data and solve problems.
+
+11. What is an Array?
+
+An array is a linear data structure that stores multiple elements and allows access using indexes.
+
+12. Why do we use Arrays?
+
+Arrays are useful when we need to store multiple values of the same general type and access elements quickly using indexes.
+
+13. What is a Stack?
+
+A stack is a linear data structure that follows LIFO (Last In, First Out).
+
+14. Why do we use Stack?
+
+Stacks are used in undo operations, browser history, function calls, and expression evaluation.
+
+15. How does Stack work?
+
+Stack works using three main operations:
+
+- Push – Add an element.
+- Pop – Remove the top element.
+- Peek – View the top element.
+
+16. What is a Queue?
+
+A queue is a linear data structure that follows FIFO (First In, First Out).
+
+17. Why do we use Queue?
+
+Queues are used in task scheduling, printer management, customer service systems, and request processing.
+
+18. How does Queue work?
+
+A queue adds elements at the rear and removes elements from the front.
+
+19. What is a Linked List?
+
+A linked list is a linear data structure consisting of nodes, where each node stores data and a reference to another node.
+
+20. How does a Linked List work?
+
+Each node stores data and a link to the next node. The first node is called the head, and the last node usually points to null.
