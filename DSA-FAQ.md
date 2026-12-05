@@ -86,3 +86,43 @@ A linked list is a linear data structure consisting of nodes, where each node st
 20. How does a Linked List work?
 
 Each node stores data and a link to the next node. The first node is called the head, and the last node usually points to null.
+
+21. What is Time Complexity?
+
+Time complexity describes how an algorithm's running time grows as the input size increases.
+
+22. Why do we calculate Time Complexity?
+
+We calculate time complexity to compare algorithms and understand which solution performs better for large inputs.
+
+23. How do you calculate Time Complexity?
+
+We analyze how many times important operations execute as the input size increases and express the growth using Big O notation.
+
+24. What is Space Complexity?
+
+Space complexity measures the memory required by an algorithm as the input size increases.
+
+25. Why is Space Complexity important?
+
+It helps us understand memory consumption and design programs that work efficiently with limited memory.
+
+26. What is Recursion?
+
+Recursion is a programming technique in which a function calls itself to solve a smaller version of the same problem.
+
+27. How does Recursion work?
+
+Recursion works by repeatedly calling a function with smaller inputs until a base condition is reached.
+
+28. What is Hashing?
+
+Hashing is a technique that converts a key into a hash value using a hash function to support efficient data storage and retrieval.
+
+29. Why do we use Hashing?
+
+Hashing helps perform searching, insertion, and deletion efficiently, typically in O(1) average time for hash tables.
+
+30. What is a Tree Data Structure?
+
+A tree is a non-linear data structure that organizes data in a hierarchical structure using nodes and edges.
